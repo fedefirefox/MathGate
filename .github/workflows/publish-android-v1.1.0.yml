@@ -1,0 +1,63 @@
+name: Publish MathGate Android v1.1.0 (expanded problem bank)
+on:
+  push:
+    branches: ['release/v1.1.0']
+    paths:
+      - '.github/workflows/publish-android-v1.1.0.yml'
+  workflow_dispatch:
+jobs:
+  publish:
+    if: github.repository == 'fedefirefox/MathGate' && github.ref == 'refs/heads/release/v1.1.0'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      TESTED_RUN_ID: '46204557350'
+      TESTED_COMMIT: 'a50722362b5cfd8c2be789b120dff4d1e88067f0'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Require successful v1.1 Android tests and complete APK build
+        run: |
+          set -euo pipefail
+          for i in $(seq 1 45); do
+            result="$(gh run view "$TESTED_RUN_ID" --repo fedefirefox/MathGate --json conclusion --jq '.conclusion')"
+            if [ "$result" = success ]; then break; fi
+            if [ "$result" = failure ] || [ "$result" = cancelled ]; then
+              echo "Required Android build failed: $result"; exit 1
+            fi
+            sleep 15
+          done
+          test "$(gh run view "$TESTED_RUN_ID" --repo fedefirefox/MathGate --json conclusion --jq '.conclusion')" = success
+      - name: Download the exact CI-tested debug-signed APK
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mathgate-v110
+          gh run download "$TESTED_RUN_ID" --repo fedefirefox/MathGate \
+            --name MathGate-debug-apk --dir /tmp/mathgate-v110
+          test -s /tmp/mathgate-v110/app-debug.apk
+          cp /tmp/mathgate-v110/app-debug.apk MathGate-v1.1.0.apk
+          test "$(stat -c%s MathGate-v1.1.0.apk)" -gt 1000000
+          sha256sum MathGate-v1.1.0.apk > MathGate-v1.1.0.sha256
+          zip -9 MathGate-v1.1.0.zip MathGate-v1.1.0.apk MathGate-v1.1.0.sha256
+      - name: Publish APK with explicit installation-compatibility warning
+        run: |
+          set -euo pipefail
+          gh release create v1.1.0 \
+            MathGate-v1.1.0.apk MathGate-v1.1.0.sha256 MathGate-v1.1.0.zip \
+            --repo fedefirefox/MathGate \
+            --target "$TESTED_COMMIT" \
+            --latest \
+            --title 'MathGate Android v1.1.0 — 540 math questions and better equation display' \
+            --notes '540 mathematical questions (180 foundation, 180 standard, 180 advanced), including more integral, ODE, PDE, and complex-analysis problems. Equations with initial conditions are shown on separate lines to prevent clipping on Samsung screens. Sixteen cat-meme captions now rotate daily with a weekday-aware weekly cycle; two artwork images are currently bundled. Safety checks and the Instagram 20-minute base plus five-minute rewards remain unchanged. CI tested, not yet Samsung-device verified. IMPORTANT: This APK is GitHub CI debug-signed. Older MathGate APKs can have incompatible signing certificates, so in-place installation and the in-app updater may reject it. In that case a one-time uninstall and reinstall is necessary; uninstall removes local MathGate history and permissions, which must be set up again. Seamless future APK upgrades require a persistent private Android release-signing key. Never bypass Android signing verification.'
+      - name: Independently verify the public APK download
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 5 --retry-delay 2 \
+            --output public.apk \
+            https://github.com/fedefirefox/MathGate/releases/download/v1.1.0/MathGate-v1.1.0.apk
+          EXPECTED="$(cut -d' ' -f1 MathGate-v1.1.0.sha256)"
+          ACTUAL="$(sha256sum public.apk | cut -d' ' -f1)"
+          test "$EXPECTED" = "$ACTUAL"
+          echo "Published MathGate v1.1.0 APK SHA-256 verified: $ACTUAL"

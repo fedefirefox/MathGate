@@ -19,16 +19,21 @@ object MathRenderer {
         web.setBackgroundColor(Color.WHITE)
         web.isVerticalScrollBarEnabled = false
         web.isHorizontalScrollBarEnabled = false
+        // Separate the ODE/PDE, initial conditions and requested result into
+        // individual MathML rows. Long lines remain horizontally scrollable.
+        val lines = latex.split("\\quad").map { it.trim() }.filter { it.isNotEmpty() }
         web.layoutParams = LinearLayout.LayoutParams(
-            -1, GateUi.dp(context, 220)
+            -1, GateUi.dp(context, (lines.size * 106 + 8).coerceAtMost(380))
         )
-        val math = Parser(latex).render()
+        val math = lines.joinToString("") {
+            "<div class=\"line\">" + Parser(it).render() + "</div>"
+        }
         val page = "<!doctype html><html><head><meta name=\"viewport\" " +
             "content=\"width=device-width,initial-scale=1,minimum-scale=1\" />" +
             "<style>html,body{margin:0;padding:0;background:#fff;color:#102A2E}" +
-            ".formula{margin:3px 0;padding:8px 4px;max-width:100%;" +
-            "overflow-x:auto;overflow-y:hidden;}" +
-            "math{font-family:serif;font-size:25px;line-height:1.6;}" +
+            ".formula{margin:0;padding:2px 4px;max-width:100%;}" +
+            ".line{margin:0 0 7px 0;overflow-x:auto;overflow-y:hidden;white-space:nowrap;}" +
+            "math{font-family:serif;font-size:clamp(18px,5.6vw,25px);line-height:1.5;}" +
             "</style></head><body><div class=\"formula\">" + math +
             "</div></body></html>"
         web.loadDataWithBaseURL(null, page, "text/html", "UTF-8", null)

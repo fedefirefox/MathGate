@@ -9,6 +9,20 @@
 
 MathGate is a free, public-source Android app. It uses a light graphite, electric lime, and teal interface, and an offline mathematical equation display.
 
+## What's new in v1.1.0? — 540 exercises and clearer math
+
+- **540 built-in exercises** (180 foundation, 180 standard, 180 advanced), compared with 54 in v0.9.4. The original 54 owner-signed problems are retained; 486 additional analytically parameterized questions ship inside the APK. Every answer is numerical and each question has a hint.
+- **More mathematical variety:** definite and improper integrals, integration by parts, trigonometric reductions, Gamma/Beta integrals, ODE resonance, heat and wave equations, and Cauchy/residue problems.
+- **Math formatting fix:** ODE/PDE statements, initial conditions and requested values are displayed on separate, horizontally scrollable lines instead of being clipped on narrow Android screens.
+- **Weekday-aware cat-meme rotation:** a different catalogue caption is selected each day, and weekdays rotate across weeks. There are 16 captions but only 2 artwork illustrations in this version; 7 distinct illustrations are not yet available.
+- **Enforcement unchanged:** 20 free Instagram minutes per day followed by 5 minutes per claimed correct mathematics challenge. The Android Usage Access, Accessibility guard and local-midnight fixes from v0.9.4 are preserved.
+
+### Important Android install and signing note
+
+The existing public v0.9.x releases used temporary GitHub CI debug signing. Independently built APKs can therefore have different signing certificates. Android will correctly reject an in-place update when certificates differ; the app will not bypass this security check. Installing v1.1.0 may require uninstalling the previous app first. **Uninstalling deletes MathGate's local progress, rewards and settings** because Android backup is disabled. Re-enable Usage Access and MathGate Accessibility Guard after reinstalling. This build is validated by CI but still needs on-device Samsung verification.
+
+For reliable future in-app updates without reinstalling, the project must use one securely stored, permanent Android release-signing key across successive APKs. The separate offline owner signature on GitHub question/meme updates has **not** been weakened or replaced.
+
 ## What's in version 0.9.4? — More accurate Instagram foreground time
 
 **Fixed two actual usage-accounting bugs:**

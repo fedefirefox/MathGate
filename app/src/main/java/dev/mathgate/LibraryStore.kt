@@ -68,7 +68,16 @@ object LibraryStore {
     private fun packaged(context: Context): Bank {
         val raw = context.assets.open(ASSET).bufferedReader(Charsets.UTF_8)
             .use { it.readText() }
-        return validate(raw)
+        val core = validate(raw)
+        // Extra exercises are trusted code-packaged assets, not remotely downloaded
+        // data. Owner-signed GitHub updates to the original core bank remain required.
+        val extra = context.assets.open("expanded_problems.json")
+            .bufferedReader(Charsets.UTF_8).use { validate(it.readText()) }
+        val merged = core.problems + extra.problems
+        require(merged.map { it.id }.distinct().size == merged.size) {
+            "Duplicate exercise IDs across packaged problem libraries"
+        }
+        return Bank(core.revision, merged)
     }
 
     fun current(context: Context): Bank {
@@ -81,7 +90,11 @@ object LibraryStore {
             if (signed == null ||
                 !signed.matches(ContentTrust.QUESTION_PATH, bytes)) return bundled
             val downloaded = validate(bytes.toString(Charsets.UTF_8))
-            if (downloaded.revision > bundled.revision) downloaded else bundled
+            if (downloaded.revision > bundled.revision) {
+                val remoteIds = downloaded.problems.map { it.id }.toSet()
+                Bank(downloaded.revision, downloaded.problems +
+                    bundled.problems.filter { it.id !in remoteIds })
+            } else bundled
         } catch (_: Exception) {
             bundled
         }
@@ -135,7 +148,7 @@ object LibraryStore {
                     ContentTrust.save(app, signed)
                     callback("Owner-signed library installed: revision " +
                         downloaded.revision + " · " +
-                        downloaded.problems.size + " problems")
+                        current(app).problems.size + " problems")
                 }
             } catch (err: Exception) {
                 callback("Signed update not installed: " +

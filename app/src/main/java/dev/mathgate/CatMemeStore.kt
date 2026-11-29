@@ -97,8 +97,15 @@ object CatMemeStore {
         val existing = if (p.getString("day", null) == today)
             p.getString("id", null) else null
         val selected = catalogue.memes.firstOrNull { it.id == existing } ?: run {
+            // One distinct caption per weekday. Advancing the seven-day
+            // catalogue window each week rotates which meme Monday receives.
+            val date = LocalDate.now()
+            val dayOfWeekIndex = date.dayOfWeek.value - 1 // Monday = 0
+            val monday = date.minusDays(dayOfWeekIndex.toLong())
+            val weekIndex = Math.floorDiv(monday.toEpochDay(), 7L)
             val index = Math.floorMod(
-                LocalDate.now().toEpochDay(), catalogue.memes.size.toLong()
+                weekIndex * 7L + dayOfWeekIndex,
+                catalogue.memes.size.toLong()
             ).toInt()
             catalogue.memes[index]
         }
