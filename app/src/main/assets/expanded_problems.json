@@ -1,0 +1,4867 @@
+{
+  "schema_version": 1,
+  "revision": 1,
+  "description": "MathGate v1.1 built-in expansion: 486 mathematically parameterized problems across three levels; complements 54 signed core problems to 540 total. Packaged with the APK; owner-signed remote updates remain unchanged.",
+  "problems": [
+    {
+      "id": "XF01_01",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{1}(1x^{2}+1x)\\,dx",
+      "answer": 0.8333333333333333,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_01",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(1\\sin(1x)+1\\sin x)\\,dx",
+      "answer": 4,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_01",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{1}}1xe^{1x^{2}}\\,dx",
+      "answer": 0.8591409142295225,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_01",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{1}e^{-1x}\\,dx",
+      "answer": 1,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_01",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=5}\\frac{z^{1}}{z-1}\\,dz",
+      "answer": 1,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=1."
+    },
+    {
+      "id": "XF06_01",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{1}{1})=?",
+      "answer": 0.36787944117144233,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_01",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{1}1xe^{1x}\\,dx",
+      "answer": 1,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_01",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{1}\\frac{1x}{1+x^{2}}\\,dx",
+      "answer": 0.34657359027997264,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_01",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(1\\sin^{3}x+1\\cos^{3}x)\\,dx",
+      "answer": 1.3333333333333333,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_01",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-5y'+4y=1e^{1t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 4.8583358577008955,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_01",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin x+1\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 2)=?",
+      "answer": 0.4871392896287467,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_01",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{1}e^{1z}}{(z-1)^{2}}\\,dz",
+      "answer": 5.43656365691809,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_01",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{1x^{0}}{1+x^{4}}\\,dx",
+      "answer": 1.1107207345395915,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_01",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{1}e^{-1x}\\ln x\\,dx",
+      "answer": 0.42278433509846713,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_01",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=1u_{xx}+1\\sin(1x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{2},1)=?",
+      "answer": 0.6321205588285577,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_01",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=1u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{\\pi}{2})=?",
+      "answer": 1,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_01",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{1z}}{(z-1)^{3}}\\,dz",
+      "answer": 1.3591409142295225,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_01",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}1x^{0}\\ln^{1}x\\,dx",
+      "answer": -1,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_02",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{1}(1x^{2}+2x)\\,dx",
+      "answer": 1.3333333333333333,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_02",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(1\\sin(1x)+2\\sin x)\\,dx",
+      "answer": 6,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_02",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{2}}1xe^{1x^{2}}\\,dx",
+      "answer": 0.1420127083438707,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_02",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{1}e^{-1x}\\,dx",
+      "answer": 2,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_02",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=6}\\frac{z^{1}}{z-1}\\,dz",
+      "answer": 1,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=1."
+    },
+    {
+      "id": "XF06_02",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{1}{2})=?",
+      "answer": 0.6065306597126334,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_02",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{1}2xe^{1x}\\,dx",
+      "answer": 2,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_02",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{1}\\frac{2x}{1+x^{2}}\\,dx",
+      "answer": 0.6931471805599453,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_02",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(1\\sin^{3}x+2\\cos^{3}x)\\,dx",
+      "answer": 2,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_02",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-5y'+4y=2e^{1t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 9.716671715401791,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_02",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin x+1\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 3)=?",
+      "answer": 0.2993668062464726,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_02",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{1}e^{1z}}{(z-2)^{2}}\\,dz",
+      "answer": 22.16716829679195,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_02",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{2x^{0}}{1+x^{4}}\\,dx",
+      "answer": 2.221441469079183,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_02",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{1}e^{-1x}\\ln x\\,dx",
+      "answer": 0.8455686701969343,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_02",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=1u_{xx}+2\\sin(1x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{2},1)=?",
+      "answer": 1.2642411176571153,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_02",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=1u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{\\pi}{4})=?",
+      "answer": 0.7071067811865475,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_02",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{1z}}{(z-2)^{3}}\\,dz",
+      "answer": 3.694528049465325,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_02",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}2x^{0}\\ln^{1}x\\,dx",
+      "answer": -2,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_03",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{1}(1x^{2}+3x)\\,dx",
+      "answer": 1.8333333333333333,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_03",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(1\\sin(1x)+3\\sin x)\\,dx",
+      "answer": 8,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_03",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{3}}1xe^{1x^{2}}\\,dx",
+      "answer": 0.05875953437093184,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_03",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{1}e^{-1x}\\,dx",
+      "answer": 3,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_03",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=7}\\frac{z^{1}}{z-1}\\,dz",
+      "answer": 1,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=1."
+    },
+    {
+      "id": "XF06_03",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{1}{3})=?",
+      "answer": 0.7165313105737893,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_03",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{1}3xe^{1x}\\,dx",
+      "answer": 3,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_03",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{1}\\frac{3x}{1+x^{2}}\\,dx",
+      "answer": 1.0397207708399179,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_03",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(1\\sin^{3}x+3\\cos^{3}x)\\,dx",
+      "answer": 2.6666666666666665,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_03",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-5y'+4y=3e^{1t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 14.575007573102685,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_03",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin x+1\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 4)=?",
+      "answer": 0.21988926267964262,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_03",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{1}e^{1z}}{(z-3)^{2}}\\,dz",
+      "answer": 80.34214769275067,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_03",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{3x^{0}}{1+x^{4}}\\,dx",
+      "answer": 3.332162203618775,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_03",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{1}e^{-1x}\\ln x\\,dx",
+      "answer": 1.2683530052954013,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_03",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=1u_{xx}+3\\sin(1x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{2},1)=?",
+      "answer": 1.896361676485673,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_03",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=1u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{\\pi}{6})=?",
+      "answer": 0.49999999999999994,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_03",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{1z}}{(z-3)^{3}}\\,dz",
+      "answer": 10.042768461593834,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_03",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}3x^{0}\\ln^{1}x\\,dx",
+      "answer": -3,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_04",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{2}(1x^{2}+1x)\\,dx",
+      "answer": 4.666666666666666,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_04",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(2\\sin(1x)+1\\sin x)\\,dx",
+      "answer": 6,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_04",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{1}}2xe^{1x^{2}}\\,dx",
+      "answer": 1.718281828459045,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_04",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{1}e^{-2x}\\,dx",
+      "answer": 0.25,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_04",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=5}\\frac{z^{1}}{z-2}\\,dz",
+      "answer": 2,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=2."
+    },
+    {
+      "id": "XF06_04",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{1}{4})=?",
+      "answer": 0.36787944117144233,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_04",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{2}1xe^{1x}\\,dx",
+      "answer": 8.38905609893065,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_04",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{2}\\frac{1x}{1+x^{2}}\\,dx",
+      "answer": 0.8047189562170501,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_04",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(2\\sin^{3}x+1\\cos^{3}x)\\,dx",
+      "answer": 2,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_04",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-6y'+5y=1e^{1t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 8.426359372517586,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_04",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin x+2\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 2)=?",
+      "answer": 0.5412658773652741,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_04",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{1}e^{2z}}{(z-1)^{2}}\\,dz",
+      "answer": 22.16716829679195,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_04",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{1x^{1}}{1+x^{4}}\\,dx",
+      "answer": 0.7853981633974483,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_04",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{1}e^{-2x}\\ln x\\,dx",
+      "answer": -0.06759071136536954,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_04",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=1u_{xx}+1\\sin(2x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{4},1)=?",
+      "answer": 0.24542109027781644,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_04",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=1u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{\\pi}{4})=?",
+      "answer": 0.5,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_04",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{2z}}{(z-1)^{3}}\\,dz",
+      "answer": 14.7781121978613,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_04",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}1x^{0}\\ln^{2}x\\,dx",
+      "answer": 2,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_05",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{2}(1x^{2}+2x)\\,dx",
+      "answer": 6.666666666666666,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_05",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(2\\sin(1x)+2\\sin x)\\,dx",
+      "answer": 8,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_05",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{2}}2xe^{1x^{2}}\\,dx",
+      "answer": 0.2840254166877414,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_05",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{1}e^{-2x}\\,dx",
+      "answer": 0.5,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_05",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=6}\\frac{z^{1}}{z-2}\\,dz",
+      "answer": 2,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=2."
+    },
+    {
+      "id": "XF06_05",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{1}{8})=?",
+      "answer": 0.6065306597126334,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_05",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{2}2xe^{1x}\\,dx",
+      "answer": 16.7781121978613,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_05",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{2}\\frac{2x}{1+x^{2}}\\,dx",
+      "answer": 1.6094379124341003,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_05",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(2\\sin^{3}x+2\\cos^{3}x)\\,dx",
+      "answer": 2.6666666666666665,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_05",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-6y'+5y=2e^{1t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 16.852718745035173,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_05",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin x+2\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 3)=?",
+      "answer": 0.31005847789813235,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_05",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{1}e^{2z}}{(z-2)^{2}}\\,dz",
+      "answer": 272.9907501657212,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_05",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{2x^{1}}{1+x^{4}}\\,dx",
+      "answer": 1.5707963267948966,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_05",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{1}e^{-2x}\\ln x\\,dx",
+      "answer": -0.13518142273073908,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_05",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=1u_{xx}+2\\sin(2x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{4},1)=?",
+      "answer": 0.4908421805556329,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_05",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=1u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{\\pi}{8})=?",
+      "answer": 0.35355339059327373,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_05",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{2z}}{(z-2)^{3}}\\,dz",
+      "answer": 109.19630006628847,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_05",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}2x^{0}\\ln^{2}x\\,dx",
+      "answer": 4,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_06",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{2}(1x^{2}+3x)\\,dx",
+      "answer": 8.666666666666666,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_06",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(2\\sin(1x)+3\\sin x)\\,dx",
+      "answer": 10,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_06",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{3}}2xe^{1x^{2}}\\,dx",
+      "answer": 0.11751906874186369,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_06",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{1}e^{-2x}\\,dx",
+      "answer": 0.75,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_06",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=7}\\frac{z^{1}}{z-2}\\,dz",
+      "answer": 2,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=2."
+    },
+    {
+      "id": "XF06_06",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{1}{12})=?",
+      "answer": 0.7165313105737893,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_06",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{2}3xe^{1x}\\,dx",
+      "answer": 25.16716829679195,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_06",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{2}\\frac{3x}{1+x^{2}}\\,dx",
+      "answer": 2.4141568686511503,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_06",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(2\\sin^{3}x+3\\cos^{3}x)\\,dx",
+      "answer": 3.333333333333333,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_06",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-6y'+5y=3e^{1t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 25.279078117552757,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_06",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin x+2\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 4)=?",
+      "answer": 0.22327217441317557,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_06",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{1}e^{2z}}{(z-3)^{2}}\\,dz",
+      "answer": 2824.0015544491457,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_06",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{3x^{1}}{1+x^{4}}\\,dx",
+      "answer": 2.356194490192345,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_06",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{1}e^{-2x}\\ln x\\,dx",
+      "answer": -0.2027721340961086,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_06",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=1u_{xx}+3\\sin(2x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{4},1)=?",
+      "answer": 0.7362632708334493,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_06",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=1u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{\\pi}{12})=?",
+      "answer": 0.24999999999999997,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_06",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{2z}}{(z-3)^{3}}\\,dz",
+      "answer": 806.8575869854702,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_06",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}3x^{0}\\ln^{2}x\\,dx",
+      "answer": 6,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_07",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{3}(1x^{2}+1x)\\,dx",
+      "answer": 13.5,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_07",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(3\\sin(1x)+1\\sin x)\\,dx",
+      "answer": 8,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_07",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{1}}3xe^{1x^{2}}\\,dx",
+      "answer": 2.577422742688568,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_07",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{1}e^{-3x}\\,dx",
+      "answer": 0.1111111111111111,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_07",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=5}\\frac{z^{1}}{z-3}\\,dz",
+      "answer": 3,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=3."
+    },
+    {
+      "id": "XF06_07",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{1}{9})=?",
+      "answer": 0.36787944117144233,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_07",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{3}1xe^{1x}\\,dx",
+      "answer": 41.171073846375336,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_07",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{3}\\frac{1x}{1+x^{2}}\\,dx",
+      "answer": 1.151292546497023,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_07",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(3\\sin^{3}x+1\\cos^{3}x)\\,dx",
+      "answer": 2.6666666666666665,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_07",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-7y'+6y=1e^{1t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 15.484764100879234,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_07",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin x+3\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 2)=?",
+      "answer": 0.5953924651018015,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_07",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{1}e^{3z}}{(z-1)^{2}}\\,dz",
+      "answer": 80.34214769275067,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_07",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{1x^{2}}{1+x^{4}}\\,dx",
+      "answer": 1.1107207345395915,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_07",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{1}e^{-3x}\\ln x\\,dx",
+      "answer": -0.0750919948410714,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_07",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=1u_{xx}+1\\sin(3x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{6},1)=?",
+      "answer": 0.11109739891065704,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_07",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=1u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{\\pi}{6})=?",
+      "answer": 0.3333333333333333,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_07",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{3z}}{(z-1)^{3}}\\,dz",
+      "answer": 90.38491615434451,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_07",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}1x^{0}\\ln^{3}x\\,dx",
+      "answer": -6,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_08",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{3}(1x^{2}+2x)\\,dx",
+      "answer": 18,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_08",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(3\\sin(1x)+2\\sin x)\\,dx",
+      "answer": 10,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_08",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{2}}3xe^{1x^{2}}\\,dx",
+      "answer": 0.4260381250316121,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_08",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{1}e^{-3x}\\,dx",
+      "answer": 0.2222222222222222,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_08",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=6}\\frac{z^{1}}{z-3}\\,dz",
+      "answer": 3,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=3."
+    },
+    {
+      "id": "XF06_08",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{1}{18})=?",
+      "answer": 0.6065306597126334,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_08",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{3}2xe^{1x}\\,dx",
+      "answer": 82.34214769275067,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_08",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{3}\\frac{2x}{1+x^{2}}\\,dx",
+      "answer": 2.302585092994046,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_08",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(3\\sin^{3}x+2\\cos^{3}x)\\,dx",
+      "answer": 3.333333333333333,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_08",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-7y'+6y=2e^{1t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 30.969528201758468,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_08",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin x+3\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 3)=?",
+      "answer": 0.32075014954979203,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_08",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{1}e^{3z}}{(z-2)^{2}}\\,dz",
+      "answer": 2824.0015544491457,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_08",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{2x^{2}}{1+x^{4}}\\,dx",
+      "answer": 2.221441469079183,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_08",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{1}e^{-3x}\\ln x\\,dx",
+      "answer": -0.1501839896821428,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_08",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=1u_{xx}+2\\sin(3x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{6},1)=?",
+      "answer": 0.22219479782131407,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_08",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=1u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{\\pi}{12})=?",
+      "answer": 0.2357022603955158,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_08",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{3z}}{(z-2)^{3}}\\,dz",
+      "answer": 1815.429570717308,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_08",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}2x^{0}\\ln^{3}x\\,dx",
+      "answer": -12,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_09",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{3}(1x^{2}+3x)\\,dx",
+      "answer": 22.5,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_09",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(3\\sin(1x)+3\\sin x)\\,dx",
+      "answer": 12,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_09",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{3}}3xe^{1x^{2}}\\,dx",
+      "answer": 0.17627860311279553,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_09",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{1}e^{-3x}\\,dx",
+      "answer": 0.3333333333333333,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_09",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=7}\\frac{z^{1}}{z-3}\\,dz",
+      "answer": 3,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=3."
+    },
+    {
+      "id": "XF06_09",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{1}{27})=?",
+      "answer": 0.7165313105737893,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_09",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{3}3xe^{1x}\\,dx",
+      "answer": 123.51322153912601,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_09",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{3}\\frac{3x}{1+x^{2}}\\,dx",
+      "answer": 3.453877639491069,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_09",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(3\\sin^{3}x+3\\cos^{3}x)\\,dx",
+      "answer": 4,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_09",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-7y'+6y=3e^{1t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 46.4542923026377,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_09",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=1u_{xx},\\quad u(x,0)=\\sin x+3\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 4)=?",
+      "answer": 0.22665508614670854,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_09",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{1}e^{3z}}{(z-3)^{2}}\\,dz",
+      "answer": 81030.83927575384,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_09",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{3x^{2}}{1+x^{4}}\\,dx",
+      "answer": 3.332162203618774,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_09",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{1}e^{-3x}\\ln x\\,dx",
+      "answer": -0.2252759845232142,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_09",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=1u_{xx}+3\\sin(3x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{6},1)=?",
+      "answer": 0.3332921967319711,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_09",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=1u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{\\pi}{18})=?",
+      "answer": 0.16666666666666666,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_09",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{3z}}{(z-3)^{3}}\\,dz",
+      "answer": 36463.87767408923,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_09",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}3x^{0}\\ln^{3}x\\,dx",
+      "answer": -18,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_10",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{1}(2x^{2}+1x)\\,dx",
+      "answer": 1.1666666666666665,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_10",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(1\\sin(3x)+1\\sin x)\\,dx",
+      "answer": 2.6666666666666665,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_10",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{1}}1xe^{2x^{2}}\\,dx",
+      "answer": 1.5972640247326626,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_10",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{2}e^{-1x}\\,dx",
+      "answer": 2,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_10",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=5}\\frac{z^{2}}{z-1}\\,dz",
+      "answer": 1,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=1."
+    },
+    {
+      "id": "XF06_10",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{1}{1})=?",
+      "answer": 0.1353352832366127,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_10",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{1}1xe^{2x}\\,dx",
+      "answer": 2.0972640247326626,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_10",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{1}\\frac{1x}{2+x^{2}}\\,dx",
+      "answer": 0.2027325540540822,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_10",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(1\\sin^{5}x+1\\cos^{5}x)\\,dx",
+      "answer": 1.0666666666666667,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_10",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-6y'+8y=1e^{2t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 8.107745434088072,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_10",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin x+1\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 2)=?",
+      "answer": 0.21988926267964262,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_10",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{2}e^{1z}}{(z-1)^{2}}\\,dz",
+      "answer": 8.154845485377136,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_10",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{1x^{0}}{1+x^{5}}\\,dx",
+      "answer": 1.068959332115595,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_10",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{2}e^{-1x}\\ln x\\,dx",
+      "answer": 1.8455686701969343,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_10",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=2u_{xx}+1\\sin(1x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{2},1)=?",
+      "answer": 0.43233235838169365,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_10",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=4u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{\\pi}{4})=?",
+      "answer": 0.5,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_10",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{1z}}{(z-1)^{4}}\\,dz",
+      "answer": 0.45304697140984085,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_10",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}1x^{1}\\ln^{1}x\\,dx",
+      "answer": -0.25,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_11",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{1}(2x^{2}+2x)\\,dx",
+      "answer": 1.6666666666666665,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_11",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(1\\sin(3x)+2\\sin x)\\,dx",
+      "answer": 4.666666666666667,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_11",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{2}}1xe^{2x^{2}}\\,dx",
+      "answer": 0.16218031767503205,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_11",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{2}e^{-1x}\\,dx",
+      "answer": 4,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_11",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=6}\\frac{z^{2}}{z-1}\\,dz",
+      "answer": 1,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=1."
+    },
+    {
+      "id": "XF06_11",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{1}{2})=?",
+      "answer": 0.36787944117144233,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_11",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{1}2xe^{2x}\\,dx",
+      "answer": 4.194528049465325,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_11",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{1}\\frac{2x}{2+x^{2}}\\,dx",
+      "answer": 0.4054651081081644,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_11",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(1\\sin^{5}x+2\\cos^{5}x)\\,dx",
+      "answer": 1.6,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_11",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-6y'+8y=2e^{2t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 16.215490868176143,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_11",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin x+1\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 3)=?",
+      "answer": 0.0963570408112544,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_11",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{2}e^{1z}}{(z-2)^{2}}\\,dz",
+      "answer": 59.1124487914452,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_11",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{2x^{0}}{1+x^{5}}\\,dx",
+      "answer": 2.13791866423119,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_11",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{2}e^{-1x}\\ln x\\,dx",
+      "answer": 3.6911373403938685,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_11",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=2u_{xx}+2\\sin(1x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{2},1)=?",
+      "answer": 0.8646647167633873,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_11",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=4u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{\\pi}{8})=?",
+      "answer": 0.35355339059327373,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_11",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{1z}}{(z-2)^{4}}\\,dz",
+      "answer": 1.231509349821775,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_11",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}2x^{1}\\ln^{1}x\\,dx",
+      "answer": -0.5,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_12",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{1}(2x^{2}+3x)\\,dx",
+      "answer": 2.1666666666666665,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_12",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(1\\sin(3x)+3\\sin x)\\,dx",
+      "answer": 6.666666666666667,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_12",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{3}}1xe^{2x^{2}}\\,dx",
+      "answer": 0.06221221725042053,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_12",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{2}e^{-1x}\\,dx",
+      "answer": 6,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_12",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=7}\\frac{z^{2}}{z-1}\\,dz",
+      "answer": 1,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=1."
+    },
+    {
+      "id": "XF06_12",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{1}{3})=?",
+      "answer": 0.513417119032592,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_12",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{1}3xe^{2x}\\,dx",
+      "answer": 6.291792074197987,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_12",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{1}\\frac{3x}{2+x^{2}}\\,dx",
+      "answer": 0.6081976621622466,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_12",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(1\\sin^{5}x+3\\cos^{5}x)\\,dx",
+      "answer": 2.1333333333333333,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_12",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-6y'+8y=3e^{2t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 24.323236302264213,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_12",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin x+1\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 4)=?",
+      "answer": 0.05413980223548653,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_12",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{2}e^{1z}}{(z-3)^{2}}\\,dz",
+      "answer": 301.28305384781504,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_12",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{3x^{0}}{1+x^{5}}\\,dx",
+      "answer": 3.206877996346785,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_12",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{2}e^{-1x}\\ln x\\,dx",
+      "answer": 5.536706010590803,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_12",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=2u_{xx}+3\\sin(1x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{2},1)=?",
+      "answer": 1.296997075145081,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_12",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=4u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{\\pi}{12})=?",
+      "answer": 0.24999999999999997,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_12",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{1z}}{(z-3)^{4}}\\,dz",
+      "answer": 3.347589487197945,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_12",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}3x^{1}\\ln^{1}x\\,dx",
+      "answer": -0.75,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_13",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{2}(2x^{2}+1x)\\,dx",
+      "answer": 7.333333333333333,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_13",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(2\\sin(3x)+1\\sin x)\\,dx",
+      "answer": 3.333333333333333,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_13",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{1}}2xe^{2x^{2}}\\,dx",
+      "answer": 3.194528049465325,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_13",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{2}e^{-2x}\\,dx",
+      "answer": 0.25,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_13",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=5}\\frac{z^{2}}{z-2}\\,dz",
+      "answer": 4,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=2."
+    },
+    {
+      "id": "XF06_13",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{1}{4})=?",
+      "answer": 0.1353352832366127,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_13",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{2}1xe^{2x}\\,dx",
+      "answer": 41.19861252485818,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_13",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{2}\\frac{1x}{2+x^{2}}\\,dx",
+      "answer": 0.5493061443340549,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_13",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(2\\sin^{5}x+1\\cos^{5}x)\\,dx",
+      "answer": 1.6,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_13",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-7y'+10y=1e^{2t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 13.206326078539332,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_13",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin x+2\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 2)=?",
+      "answer": 0.22327217441317557,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_13",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{2}e^{2z}}{(z-1)^{2}}\\,dz",
+      "answer": 29.5562243957226,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_13",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{1x^{1}}{1+x^{5}}\\,dx",
+      "answer": 0.6606531998388249,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_13",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{2}e^{-2x}\\ln x\\,dx",
+      "answer": 0.05740928863463046,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_13",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=2u_{xx}+1\\sin(2x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{4},1)=?",
+      "answer": 0.12495806717151219,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_13",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=4u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{\\pi}{8})=?",
+      "answer": 0.25,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_13",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{2z}}{(z-1)^{4}}\\,dz",
+      "answer": 9.8520747985742,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_13",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}1x^{1}\\ln^{2}x\\,dx",
+      "answer": 0.25,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_14",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{2}(2x^{2}+2x)\\,dx",
+      "answer": 9.333333333333332,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_14",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(2\\sin(3x)+2\\sin x)\\,dx",
+      "answer": 5.333333333333333,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_14",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{2}}2xe^{2x^{2}}\\,dx",
+      "answer": 0.3243606353500641,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_14",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{2}e^{-2x}\\,dx",
+      "answer": 0.5,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_14",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=6}\\frac{z^{2}}{z-2}\\,dz",
+      "answer": 4,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=2."
+    },
+    {
+      "id": "XF06_14",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{1}{8})=?",
+      "answer": 0.36787944117144233,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_14",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{2}2xe^{2x}\\,dx",
+      "answer": 82.39722504971635,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_14",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{2}\\frac{2x}{2+x^{2}}\\,dx",
+      "answer": 1.0986122886681098,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_14",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(2\\sin^{5}x+2\\cos^{5}x)\\,dx",
+      "answer": 2.1333333333333333,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_14",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-7y'+10y=2e^{2t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 26.412652157078664,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_14",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin x+2\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 3)=?",
+      "answer": 0.0964890367575712,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_14",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{2}e^{2z}}{(z-2)^{2}}\\,dz",
+      "answer": 655.1778003977308,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_14",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{2x^{1}}{1+x^{5}}\\,dx",
+      "answer": 1.3213063996776497,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_14",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{2}e^{-2x}\\ln x\\,dx",
+      "answer": 0.11481857726926092,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_14",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=2u_{xx}+2\\sin(2x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{4},1)=?",
+      "answer": 0.24991613434302437,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_14",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=4u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{\\pi}{16})=?",
+      "answer": 0.17677669529663687,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_14",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{2z}}{(z-2)^{4}}\\,dz",
+      "answer": 72.79753337752565,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_14",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}2x^{1}\\ln^{2}x\\,dx",
+      "answer": 0.5,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_15",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{2}(2x^{2}+3x)\\,dx",
+      "answer": 11.333333333333332,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_15",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(2\\sin(3x)+3\\sin x)\\,dx",
+      "answer": 7.333333333333333,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_15",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{3}}2xe^{2x^{2}}\\,dx",
+      "answer": 0.12442443450084106,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_15",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{2}e^{-2x}\\,dx",
+      "answer": 0.75,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_15",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=7}\\frac{z^{2}}{z-2}\\,dz",
+      "answer": 4,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=2."
+    },
+    {
+      "id": "XF06_15",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{1}{12})=?",
+      "answer": 0.513417119032592,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_15",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{2}3xe^{2x}\\,dx",
+      "answer": 123.59583757457453,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_15",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{2}\\frac{3x}{2+x^{2}}\\,dx",
+      "answer": 1.6479184330021646,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_15",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(2\\sin^{5}x+3\\cos^{5}x)\\,dx",
+      "answer": 2.6666666666666665,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_15",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-7y'+10y=3e^{2t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 39.618978235618,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_15",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin x+2\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 4)=?",
+      "answer": 0.05415301673444564,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_15",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{2}e^{2z}}{(z-3)^{2}}\\,dz",
+      "answer": 9682.291043825642,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_15",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{3x^{1}}{1+x^{5}}\\,dx",
+      "answer": 1.9819595995164747,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_15",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{2}e^{-2x}\\ln x\\,dx",
+      "answer": 0.1722278659038914,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_15",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=2u_{xx}+3\\sin(2x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{4},1)=?",
+      "answer": 0.37487420151453654,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_15",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=4u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{\\pi}{24})=?",
+      "answer": 0.12499999999999999,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_15",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{2z}}{(z-3)^{4}}\\,dz",
+      "answer": 537.9050579903135,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_15",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}3x^{1}\\ln^{2}x\\,dx",
+      "answer": 0.75,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_16",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{3}(2x^{2}+1x)\\,dx",
+      "answer": 22.5,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_16",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(3\\sin(3x)+1\\sin x)\\,dx",
+      "answer": 4,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_16",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{1}}3xe^{2x^{2}}\\,dx",
+      "answer": 4.791792074197987,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_16",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{2}e^{-3x}\\,dx",
+      "answer": 0.07407407407407407,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_16",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=5}\\frac{z^{2}}{z-3}\\,dz",
+      "answer": 9,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=3."
+    },
+    {
+      "id": "XF06_16",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{1}{9})=?",
+      "answer": 0.1353352832366127,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_16",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{3}1xe^{2x}\\,dx",
+      "answer": 504.5359918659189,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_16",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{3}\\frac{1x}{2+x^{2}}\\,dx",
+      "answer": 0.8523740461192126,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_16",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(3\\sin^{5}x+1\\cos^{5}x)\\,dx",
+      "answer": 2.1333333333333333,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_16",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-8y'+12y=1e^{2t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 22.905219562380115,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_16",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin x+3\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 2)=?",
+      "answer": 0.22665508614670854,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_16",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{2}e^{3z}}{(z-1)^{2}}\\,dz",
+      "answer": 100.42768461593835,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_16",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{1x^{2}}{1+x^{5}}\\,dx",
+      "answer": 0.6606531998388248,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_16",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{2}e^{-3x}\\ln x\\,dx",
+      "answer": -0.013024292857010566,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_16",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=2u_{xx}+1\\sin(3x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{6},1)=?",
+      "answer": 0.055555554709445565,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_16",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=4u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{\\pi}{12})=?",
+      "answer": 0.16666666666666666,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_16",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{3z}}{(z-1)^{4}}\\,dz",
+      "answer": 90.38491615434451,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_16",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}1x^{1}\\ln^{3}x\\,dx",
+      "answer": -0.375,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_17",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{3}(2x^{2}+2x)\\,dx",
+      "answer": 27,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_17",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(3\\sin(3x)+2\\sin x)\\,dx",
+      "answer": 6,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_17",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{2}}3xe^{2x^{2}}\\,dx",
+      "answer": 0.48654095302509615,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_17",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{2}e^{-3x}\\,dx",
+      "answer": 0.14814814814814814,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_17",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=6}\\frac{z^{2}}{z-3}\\,dz",
+      "answer": 9,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=3."
+    },
+    {
+      "id": "XF06_17",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{1}{18})=?",
+      "answer": 0.36787944117144233,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_17",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{3}2xe^{2x}\\,dx",
+      "answer": 1009.0719837318378,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_17",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{3}\\frac{2x}{2+x^{2}}\\,dx",
+      "answer": 1.7047480922384253,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_17",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(3\\sin^{5}x+2\\cos^{5}x)\\,dx",
+      "answer": 2.6666666666666665,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_17",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-8y'+12y=2e^{2t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 45.81043912476023,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_17",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin x+3\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 3)=?",
+      "answer": 0.09662103270388797,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_17",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{2}e^{3z}}{(z-2)^{2}}\\,dz",
+      "answer": 6454.860695883762,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_17",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{2x^{2}}{1+x^{5}}\\,dx",
+      "answer": 1.3213063996776495,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_17",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{2}e^{-3x}\\ln x\\,dx",
+      "answer": -0.026048585714021133,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_17",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=2u_{xx}+2\\sin(3x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{6},1)=?",
+      "answer": 0.11111110941889113,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_17",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=4u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{\\pi}{24})=?",
+      "answer": 0.1178511301977579,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_17",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{3z}}{(z-2)^{4}}\\,dz",
+      "answer": 1815.429570717308,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_17",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}2x^{1}\\ln^{3}x\\,dx",
+      "answer": -0.75,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_18",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{3}(2x^{2}+3x)\\,dx",
+      "answer": 31.5,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_18",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(3\\sin(3x)+3\\sin x)\\,dx",
+      "answer": 8,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_18",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{3}}3xe^{2x^{2}}\\,dx",
+      "answer": 0.1866366517512616,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_18",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{2}e^{-3x}\\,dx",
+      "answer": 0.2222222222222222,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_18",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=7}\\frac{z^{2}}{z-3}\\,dz",
+      "answer": 9,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=3."
+    },
+    {
+      "id": "XF06_18",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{1}{27})=?",
+      "answer": 0.513417119032592,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_18",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{3}3xe^{2x}\\,dx",
+      "answer": 1513.6079755977566,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_18",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{3}\\frac{3x}{2+x^{2}}\\,dx",
+      "answer": 2.557122138357638,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_18",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(3\\sin^{5}x+3\\cos^{5}x)\\,dx",
+      "answer": 3.2,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_18",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-8y'+12y=3e^{2t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 68.71565868714035,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_18",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=2u_{xx},\\quad u(x,0)=\\sin x+3\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 4)=?",
+      "answer": 0.05416623123340475,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_18",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{2}e^{3z}}{(z-3)^{2}}\\,dz",
+      "answer": 267401.7696099877,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_18",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{3x^{2}}{1+x^{5}}\\,dx",
+      "answer": 1.9819595995164743,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_18",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{2}e^{-3x}\\ln x\\,dx",
+      "answer": -0.0390728785710317,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_18",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=2u_{xx}+3\\sin(3x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{6},1)=?",
+      "answer": 0.1666666641283367,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_18",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=4u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{\\pi}{36})=?",
+      "answer": 0.08333333333333333,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_18",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{3z}}{(z-3)^{4}}\\,dz",
+      "answer": 36463.87767408923,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_18",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}3x^{1}\\ln^{3}x\\,dx",
+      "answer": -1.125,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_19",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{1}(3x^{2}+1x)\\,dx",
+      "answer": 1.5,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_19",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(1\\sin(5x)+1\\sin x)\\,dx",
+      "answer": 2.4,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_19",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{1}}1xe^{3x^{2}}\\,dx",
+      "answer": 3.180922820531278,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_19",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{3}e^{-1x}\\,dx",
+      "answer": 6,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_19",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=5}\\frac{z^{3}}{z-1}\\,dz",
+      "answer": 1,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=1."
+    },
+    {
+      "id": "XF06_19",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{1}{1})=?",
+      "answer": 0.049787068367863944,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_19",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{1}1xe^{3x}\\,dx",
+      "answer": 4.5745637607083705,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_19",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{1}\\frac{1x}{3+x^{2}}\\,dx",
+      "answer": 0.14384103622589042,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_19",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(1\\sin^{7}x+1\\cos^{7}x)\\,dx",
+      "answer": 0.9142857142857143,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_19",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-7y'+12y=1e^{3t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 14.4270761867689,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_19",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin x+1\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 2)=?",
+      "answer": 0.10846460745640063,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_19",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{3}e^{1z}}{(z-1)^{2}}\\,dz",
+      "answer": 10.87312731383618,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_19",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{1x^{0}}{1+x^{6}}\\,dx",
+      "answer": 1.0471975511965979,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_19",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{3}e^{-1x}\\ln x\\,dx",
+      "answer": 7.536706010590802,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_19",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=3u_{xx}+1\\sin(1x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{2},1)=?",
+      "answer": 0.3167376438773787,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_19",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=9u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{\\pi}{6})=?",
+      "answer": 0.3333333333333333,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_19",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{1z}}{(z-1)^{5}}\\,dz",
+      "answer": 0.11326174285246021,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_19",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}1x^{2}\\ln^{1}x\\,dx",
+      "answer": -0.1111111111111111,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_20",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{1}(3x^{2}+2x)\\,dx",
+      "answer": 2,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_20",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(1\\sin(5x)+2\\sin x)\\,dx",
+      "answer": 4.4,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_20",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{2}}1xe^{3x^{2}}\\,dx",
+      "answer": 0.1861666694354458,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_20",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{3}e^{-1x}\\,dx",
+      "answer": 12,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_20",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=6}\\frac{z^{3}}{z-1}\\,dz",
+      "answer": 1,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=1."
+    },
+    {
+      "id": "XF06_20",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{1}{2})=?",
+      "answer": 0.22313016014842982,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_20",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{1}2xe^{3x}\\,dx",
+      "answer": 9.149127521416741,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_20",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{1}\\frac{2x}{3+x^{2}}\\,dx",
+      "answer": 0.28768207245178085,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_20",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(1\\sin^{7}x+2\\cos^{7}x)\\,dx",
+      "answer": 1.3714285714285714,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_20",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-7y'+12y=2e^{3t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 28.8541523735378,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_20",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin x+1\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 3)=?",
+      "answer": 0.03207664453456336,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_20",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{3}e^{1z}}{(z-2)^{2}}\\,dz",
+      "answer": 147.78112197861302,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_20",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{2x^{0}}{1+x^{6}}\\,dx",
+      "answer": 2.0943951023931957,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_20",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{3}e^{-1x}\\ln x\\,dx",
+      "answer": 15.073412021181603,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_20",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=3u_{xx}+2\\sin(1x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{2},1)=?",
+      "answer": 0.6334752877547574,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_20",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=9u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{\\pi}{12})=?",
+      "answer": 0.2357022603955158,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_20",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{1z}}{(z-2)^{5}}\\,dz",
+      "answer": 0.30787733745544377,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_20",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}2x^{2}\\ln^{1}x\\,dx",
+      "answer": -0.2222222222222222,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_21",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{1}(3x^{2}+3x)\\,dx",
+      "answer": 2.5,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_21",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(1\\sin(5x)+3\\sin x)\\,dx",
+      "answer": 6.4,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_21",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{3}}1xe^{3x^{2}}\\,dx",
+      "answer": 0.06593540418101491,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_21",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{3}e^{-1x}\\,dx",
+      "answer": 18,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_21",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=7}\\frac{z^{3}}{z-1}\\,dz",
+      "answer": 1,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=1."
+    },
+    {
+      "id": "XF06_21",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{1}{3})=?",
+      "answer": 0.36787944117144233,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_21",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{1}3xe^{3x}\\,dx",
+      "answer": 13.723691282125111,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_21",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{1}\\frac{3x}{3+x^{2}}\\,dx",
+      "answer": 0.4315231086776713,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_21",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(1\\sin^{7}x+3\\cos^{7}x)\\,dx",
+      "answer": 1.8285714285714285,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_21",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-7y'+12y=3e^{3t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 43.2812285603067,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_21",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin x+1\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 4)=?",
+      "answer": 0.013531698553268412,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_21",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{3}e^{1z}}{(z-3)^{2}}\\,dz",
+      "answer": 1084.618993852134,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_21",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{3x^{0}}{1+x^{6}}\\,dx",
+      "answer": 3.1415926535897936,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_21",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{3}e^{-1x}\\ln x\\,dx",
+      "answer": 22.610118031772405,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_21",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=3u_{xx}+3\\sin(1x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{2},1)=?",
+      "answer": 0.950212931632136,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_21",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=9u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(1x),\\quad u(\\frac{\\pi}{2},\\frac{\\pi}{18})=?",
+      "answer": 0.16666666666666666,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_21",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{1z}}{(z-3)^{5}}\\,dz",
+      "answer": 0.8368973717994862,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_21",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}3x^{2}\\ln^{1}x\\,dx",
+      "answer": -0.3333333333333333,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_22",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{2}(3x^{2}+1x)\\,dx",
+      "answer": 10,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_22",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(2\\sin(5x)+1\\sin x)\\,dx",
+      "answer": 2.8,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_22",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{1}}2xe^{3x^{2}}\\,dx",
+      "answer": 6.361845641062556,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_22",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{3}e^{-2x}\\,dx",
+      "answer": 0.375,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_22",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=5}\\frac{z^{3}}{z-2}\\,dz",
+      "answer": 8,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=2."
+    },
+    {
+      "id": "XF06_22",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{1}{4})=?",
+      "answer": 0.049787068367863944,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_22",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{2}1xe^{3x}\\,dx",
+      "answer": 224.23821860707505,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_22",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{2}\\frac{1x}{3+x^{2}}\\,dx",
+      "answer": 0.42364893019360184,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_22",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(2\\sin^{7}x+1\\cos^{7}x)\\,dx",
+      "answer": 1.3714285714285714,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_22",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-8y'+15y=1e^{3t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 22.0391370832534,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_22",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin x+2\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 2)=?",
+      "answer": 0.10867603943974645,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_22",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{3}e^{2z}}{(z-1)^{2}}\\,dz",
+      "answer": 36.945280494653254,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_22",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{1x^{1}}{1+x^{6}}\\,dx",
+      "answer": 0.6045997880780726,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_22",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{3}e^{-2x}\\ln x\\,dx",
+      "answer": 0.21111393295194564,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_22",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=3u_{xx}+1\\sin(2x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{4},1)=?",
+      "answer": 0.08333282131563721,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_22",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=9u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{\\pi}{12})=?",
+      "answer": 0.16666666666666666,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_22",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{2z}}{(z-1)^{5}}\\,dz",
+      "answer": 4.9260373992871,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_22",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}1x^{2}\\ln^{2}x\\,dx",
+      "answer": 0.07407407407407407,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_23",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{2}(3x^{2}+2x)\\,dx",
+      "answer": 12,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_23",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(2\\sin(5x)+2\\sin x)\\,dx",
+      "answer": 4.8,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_23",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{2}}2xe^{3x^{2}}\\,dx",
+      "answer": 0.3723333388708916,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_23",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{3}e^{-2x}\\,dx",
+      "answer": 0.75,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_23",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=6}\\frac{z^{3}}{z-2}\\,dz",
+      "answer": 8,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=2."
+    },
+    {
+      "id": "XF06_23",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{1}{8})=?",
+      "answer": 0.22313016014842982,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_23",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{2}2xe^{3x}\\,dx",
+      "answer": 448.4764372141501,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_23",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{2}\\frac{2x}{3+x^{2}}\\,dx",
+      "answer": 0.8472978603872037,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_23",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(2\\sin^{7}x+2\\cos^{7}x)\\,dx",
+      "answer": 1.8285714285714285,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_23",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-8y'+15y=2e^{3t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 44.0782741665068,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_23",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin x+2\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 3)=?",
+      "answer": 0.03207827411414752,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_23",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{3}e^{2z}}{(z-2)^{2}}\\,dz",
+      "answer": 1528.7482009280386,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_23",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{2x^{1}}{1+x^{6}}\\,dx",
+      "answer": 1.2091995761561452,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_23",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{3}e^{-2x}\\ln x\\,dx",
+      "answer": 0.4222278659038913,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_23",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=3u_{xx}+2\\sin(2x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{4},1)=?",
+      "answer": 0.16666564263127442,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_23",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=9u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{\\pi}{24})=?",
+      "answer": 0.1178511301977579,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_23",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{2z}}{(z-2)^{5}}\\,dz",
+      "answer": 36.39876668876283,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_23",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}2x^{2}\\ln^{2}x\\,dx",
+      "answer": 0.14814814814814814,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_24",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{2}(3x^{2}+3x)\\,dx",
+      "answer": 14,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_24",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(2\\sin(5x)+3\\sin x)\\,dx",
+      "answer": 6.8,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_24",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{3}}2xe^{3x^{2}}\\,dx",
+      "answer": 0.13187080836202983,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_24",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{3}e^{-2x}\\,dx",
+      "answer": 1.125,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_24",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=7}\\frac{z^{3}}{z-2}\\,dz",
+      "answer": 8,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=2."
+    },
+    {
+      "id": "XF06_24",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{1}{12})=?",
+      "answer": 0.36787944117144233,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_24",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{2}3xe^{3x}\\,dx",
+      "answer": 672.7146558212252,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_24",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{2}\\frac{3x}{3+x^{2}}\\,dx",
+      "answer": 1.2709467905808056,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_24",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(2\\sin^{7}x+3\\cos^{7}x)\\,dx",
+      "answer": 2.2857142857142856,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_24",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-8y'+15y=3e^{3t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 66.11741124976021,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_24",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin x+2\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 4)=?",
+      "answer": 0.013531750172404971,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_24",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{3}e^{2z}}{(z-3)^{2}}\\,dz",
+      "answer": 32677.732272911544,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_24",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{3x^{1}}{1+x^{6}}\\,dx",
+      "answer": 1.8137993642342178,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_24",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{3}e^{-2x}\\ln x\\,dx",
+      "answer": 0.6333417988558369,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_24",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=3u_{xx}+3\\sin(2x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{4},1)=?",
+      "answer": 0.24999846394691166,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_24",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=9u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(2x),\\quad u(\\frac{\\pi}{4},\\frac{\\pi}{36})=?",
+      "answer": 0.08333333333333333,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_24",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{2z}}{(z-3)^{5}}\\,dz",
+      "answer": 268.95252899515674,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_24",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}3x^{2}\\ln^{2}x\\,dx",
+      "answer": 0.2222222222222222,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_25",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{3}(3x^{2}+1x)\\,dx",
+      "answer": 31.5,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_25",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(3\\sin(5x)+1\\sin x)\\,dx",
+      "answer": 3.2,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_25",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{1}}3xe^{3x^{2}}\\,dx",
+      "answer": 9.542768461593834,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_25",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{3}e^{-3x}\\,dx",
+      "answer": 0.07407407407407407,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_25",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=5}\\frac{z^{3}}{z-3}\\,dz",
+      "answer": 27,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=3."
+    },
+    {
+      "id": "XF06_25",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{1}{9})=?",
+      "answer": 0.049787068367863944,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_25",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{3}1xe^{3x}\\,dx",
+      "answer": 7202.852380067008,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_25",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{3}\\frac{1x}{3+x^{2}}\\,dx",
+      "answer": 0.6931471805599453,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_25",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(3\\sin^{7}x+1\\cos^{7}x)\\,dx",
+      "answer": 1.8285714285714285,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_25",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-9y'+18y=1e^{3t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 35.89851619999828,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_25",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin x+3\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 2)=?",
+      "answer": 0.10888747142309226,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_25",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{3}e^{3z}}{(z-1)^{2}}\\,dz",
+      "answer": 120.51322153912601,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_25",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{1x^{2}}{1+x^{6}}\\,dx",
+      "answer": 0.5235987755982988,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_25",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}1x^{3}e^{-3x}\\ln x\\,dx",
+      "answer": 0.011667065167680778,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_25",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=3u_{xx}+1\\sin(3x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{6},1)=?",
+      "answer": 0.037037037036967424,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_25",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=9u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{\\pi}{18})=?",
+      "answer": 0.1111111111111111,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_25",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{3z}}{(z-1)^{5}}\\,dz",
+      "answer": 67.78868711575838,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_25",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}1x^{2}\\ln^{3}x\\,dx",
+      "answer": -0.07407407407407407,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_26",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{3}(3x^{2}+2x)\\,dx",
+      "answer": 36,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_26",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(3\\sin(5x)+2\\sin x)\\,dx",
+      "answer": 5.2,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_26",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{2}}3xe^{3x^{2}}\\,dx",
+      "answer": 0.5585000083063374,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_26",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{3}e^{-3x}\\,dx",
+      "answer": 0.14814814814814814,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_26",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=6}\\frac{z^{3}}{z-3}\\,dz",
+      "answer": 27,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=3."
+    },
+    {
+      "id": "XF06_26",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{1}{18})=?",
+      "answer": 0.22313016014842982,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_26",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{3}2xe^{3x}\\,dx",
+      "answer": 14405.704760134016,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_26",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{3}\\frac{2x}{3+x^{2}}\\,dx",
+      "answer": 1.3862943611198906,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_26",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(3\\sin^{7}x+2\\cos^{7}x)\\,dx",
+      "answer": 2.2857142857142856,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_26",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-9y'+18y=2e^{3t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 71.79703239999655,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_26",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin x+3\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 3)=?",
+      "answer": 0.032079903693731676,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_26",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{3}e^{3z}}{(z-2)^{2}}\\,dz",
+      "answer": 14523.436565738464,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_26",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{2x^{2}}{1+x^{6}}\\,dx",
+      "answer": 1.0471975511965976,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_26",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}2x^{3}e^{-3x}\\ln x\\,dx",
+      "answer": 0.023334130335361556,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_26",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=3u_{xx}+2\\sin(3x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{6},1)=?",
+      "answer": 0.07407407407393485,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_26",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=9u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{\\pi}{36})=?",
+      "answer": 0.07856742013183861,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_26",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{3z}}{(z-2)^{5}}\\,dz",
+      "answer": 1361.572178037981,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_26",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}2x^{2}\\ln^{3}x\\,dx",
+      "answer": -0.14814814814814814,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    },
+    {
+      "id": "XF01_27",
+      "level": "foundation",
+      "topic": "Standard integrals · Polynomial",
+      "prompt": "Evaluate the definite polynomial integral.",
+      "latex": "\\int_{0}^{3}(3x^{2}+3x)\\,dx",
+      "answer": 40.5,
+      "tolerance": 0.008,
+      "hint": "Apply the power rule term by term."
+    },
+    {
+      "id": "XF02_27",
+      "level": "foundation",
+      "topic": "Standard integrals · Trigonometric",
+      "prompt": "Evaluate the trigonometric integral.",
+      "latex": "\\int_{0}^{\\pi}(3\\sin(5x)+3\\sin x)\\,dx",
+      "answer": 7.2,
+      "tolerance": 0.008,
+      "hint": "Integrate each odd sine harmonic on [0, π]."
+    },
+    {
+      "id": "XF03_27",
+      "level": "foundation",
+      "topic": "Standard integrals · Exponential substitution",
+      "prompt": "Evaluate the integral by substituting u=x².",
+      "latex": "\\int_{0}^{\\frac{1}{3}}3xe^{3x^{2}}\\,dx",
+      "answer": 0.19780621254304476,
+      "tolerance": 0.008,
+      "hint": "Set u=x², keeping the transformed integration limits."
+    },
+    {
+      "id": "XF04_27",
+      "level": "foundation",
+      "topic": "Improper integrals · Gamma function",
+      "prompt": "Evaluate the improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{3}e^{-3x}\\,dx",
+      "answer": 0.2222222222222222,
+      "tolerance": 0.008,
+      "hint": "Use Γ(n+1)=n! and scale the exponential."
+    },
+    {
+      "id": "XF05_27",
+      "level": "foundation",
+      "topic": "Complex analysis · Cauchy integral",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=7}\\frac{z^{3}}{z-3}\\,dz",
+      "answer": 27,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's integral formula at z=3."
+    },
+    {
+      "id": "XF06_27",
+      "level": "foundation",
+      "topic": "PDE · Heat equation",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the heat eigenmode at the specified point.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{1}{27})=?",
+      "answer": 0.36787944117144233,
+      "tolerance": 0.008,
+      "hint": "A sine eigenmode decays as e^{−κn²t}."
+    },
+    {
+      "id": "XS01_27",
+      "level": "standard",
+      "topic": "Standard integrals · Integration by parts",
+      "prompt": "Calculate the definite integral.",
+      "latex": "\\int_{0}^{3}3xe^{3x}\\,dx",
+      "answer": 21608.557140201025,
+      "tolerance": 0.008,
+      "hint": "Integrate by parts with u=x and dv=e^{ax}dx."
+    },
+    {
+      "id": "XS02_27",
+      "level": "standard",
+      "topic": "Standard integrals · Logarithmic substitution",
+      "prompt": "Evaluate the integral.",
+      "latex": "\\int_{0}^{3}\\frac{3x}{3+x^{2}}\\,dx",
+      "answer": 2.0794415416798357,
+      "tolerance": 0.008,
+      "hint": "Use u=a+x²; the result is a logarithm."
+    },
+    {
+      "id": "XS03_27",
+      "level": "standard",
+      "topic": "Standard integrals · Trigonometric reduction",
+      "prompt": "Evaluate the odd-power trigonometric integral.",
+      "latex": "\\int_{0}^{\\frac{\\pi}{2}}(3\\sin^{7}x+3\\cos^{7}x)\\,dx",
+      "answer": 2.742857142857143,
+      "tolerance": 0.008,
+      "hint": "Apply the odd-power sine reduction formula and symmetry."
+    },
+    {
+      "id": "XS04_27",
+      "level": "standard",
+      "topic": "ODE · Exponential resonance",
+      "prompt": "Solve the ODE with y(0)=y'(0)=0 and evaluate y(1).",
+      "latex": "y''-9y'+18y=3e^{3t},\\quad y(0)=y'(0)=0,\\quad y(1)=?",
+      "answer": 107.69554859999482,
+      "tolerance": 0.008,
+      "hint": "Factor the characteristic polynomial; multiply the resonant ansatz by t."
+    },
+    {
+      "id": "XS05_27",
+      "level": "standard",
+      "topic": "PDE · Fourier heat solution",
+      "prompt": "Zero Dirichlet boundaries on (0,π). Evaluate the solution.",
+      "latex": "u_t=3u_{xx},\\quad u(x,0)=\\sin x+3\\sin(2x),\\quad u(\\frac{\\pi}{3},\\ln 4)=?",
+      "answer": 0.01353180179154153,
+      "tolerance": 0.008,
+      "hint": "Each sine harmonic decays at its own n² rate."
+    },
+    {
+      "id": "XS06_27",
+      "level": "standard",
+      "topic": "Residue theorem · Double pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{z^{3}e^{3z}}{(z-3)^{2}}\\,dz",
+      "answer": 875133.0641781415,
+      "tolerance": 0.008,
+      "hint": "Apply Cauchy's derivative formula to z^n e^{az}."
+    },
+    {
+      "id": "XA01_27",
+      "level": "advanced",
+      "topic": "Improper integrals · Euler beta function",
+      "prompt": "Evaluate the improper integral (0<p<q).",
+      "latex": "\\int_{0}^{\\infty}\\frac{3x^{2}}{1+x^{6}}\\,dx",
+      "answer": 1.5707963267948966,
+      "tolerance": 0.008,
+      "hint": "Use ∫x^{p−1}/(1+x^q)dx = π/[q sin(πp/q)]."
+    },
+    {
+      "id": "XA02_27",
+      "level": "advanced",
+      "topic": "Improper integrals · Gamma derivative",
+      "prompt": "Evaluate the logarithm-weighted improper integral.",
+      "latex": "\\int_{0}^{\\infty}3x^{3}e^{-3x}\\ln x\\,dx",
+      "answer": 0.03500119550304233,
+      "tolerance": 0.008,
+      "hint": "Differentiate Γ(s+1)/a^{s+1} with respect to s; ψ(n+1)=H_n−γ."
+    },
+    {
+      "id": "XA03_27",
+      "level": "advanced",
+      "topic": "PDE · Forced heat eigenmode",
+      "prompt": "Zero Dirichlet boundaries on (0,π); initially u=0. Find the value.",
+      "latex": "u_t=3u_{xx}+3\\sin(3x),\\quad u(x,0)=0,\\quad u(\\frac{\\pi}{6},1)=?",
+      "answer": 0.11111111111090227,
+      "tolerance": 0.008,
+      "hint": "Project the forcing onto a sine eigenmode and solve its first-order ODE."
+    },
+    {
+      "id": "XA04_27",
+      "level": "advanced",
+      "topic": "PDE · Wave equation with velocity",
+      "prompt": "On the whole line, solve the wave equation with zero displacement and the specified initial velocity.",
+      "latex": "u_{tt}=9u_{xx},\\quad u(x,0)=0,\\quad u_t(x,0)=\\sin(3x),\\quad u(\\frac{\\pi}{6},\\frac{\\pi}{54})=?",
+      "answer": 0.05555555555555555,
+      "tolerance": 0.008,
+      "hint": "Use the normal mode u=sin(nx)sin(cnt)/(cn)."
+    },
+    {
+      "id": "XA05_27",
+      "level": "advanced",
+      "topic": "Residue theorem · Higher-order pole",
+      "prompt": "Evaluate the counterclockwise contour integral normalized by 2πi.",
+      "latex": "\\frac{1}{2\\pi i}\\oint_{|z|=4}\\frac{e^{3z}}{(z-3)^{5}}\\,dz",
+      "answer": 27347.90825556692,
+      "tolerance": 0.008,
+      "hint": "Apply the higher-order Cauchy derivative formula."
+    },
+    {
+      "id": "XA06_27",
+      "level": "advanced",
+      "topic": "Improper integrals · Logarithmic moments",
+      "prompt": "Evaluate the logarithmic improper integral.",
+      "latex": "\\int_{0}^{1}3x^{2}\\ln^{3}x\\,dx",
+      "answer": -0.2222222222222222,
+      "tolerance": 0.008,
+      "hint": "Differentiate ∫₀¹ x^{p−1}dx=1/p repeatedly with respect to p."
+    }
+  ]
+}
