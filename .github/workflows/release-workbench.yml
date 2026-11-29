@@ -18,7 +18,7 @@ jobs:
           set -euo pipefail
           mkdir -p /tmp/workbench
           git archive --format=zip HEAD -o /tmp/workbench/source.zip
-          sdkmanager "build-tools;35.0.0" >/dev/null
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "build-tools;35.0.0" >/dev/null
           cp "$ANDROID_HOME/build-tools/35.0.0/lib/apksigner.jar" /tmp/workbench/apksigner.jar
           git rev-parse HEAD > /tmp/workbench/source-commit.txt
       - uses: actions/upload-artifact@v4
